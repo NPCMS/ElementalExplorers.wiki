@@ -2,6 +2,7 @@
 
 
 This is the repository for our [Games project](https://www.bris.ac.uk/unit-programme-catalogue/UnitDetails.jsa?ayrCode=22%2F23&unitCode=COMS30043).
+
 The team consists of Matthew Swann, James Millan. Imran Zamin Ali, Stephen Brock, George Wigley and Alex Elwood.
 
 
