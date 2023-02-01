@@ -34,7 +34,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using XNode;
 
-public class simpleNode : Node {
+public class SimpleNode : Node {
 
 	// Use this for initialization
 	protected override void Init() {
