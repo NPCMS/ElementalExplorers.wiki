@@ -142,7 +142,21 @@ An example of a custom GUI for rendering a preview texture is as follows:
     }
 ```
 
-Where 'preview' is a Texture2D which was initialised in the CalculateOutputs method.
+Where 'preview' is a ```Texture2D``` which was initialised in the CalculateOutputs method.
 
 ### Menus
 When adding a node by default it will appear in the right click menu, it is possible and recommended to embed nodes in sub menus to prevent clutter. To do this read https://github.com/Siccity/xNode/wiki/Nodes at the bottom under Tips the process is explained.
+
+# Data types
+
+All data types must be serializable, so the class/struct should have the [System.Serializable] attribute and contain no references or other unserializable data.
+
+## Current data types
+
+All of these types cannot be cast, trying to connect ports with differing types will most likely output null.
+
+```GlobeBoundingBox``` is a struct containing four double precision floats containing latitude and logitudes defining a bounding box on the globe.
+
+```ElevationData``` is a class containing a 2D float array (has to be normalized between 0-1 before output), the minimum and maximum height to scale and offset the terrain on output.
+
+```Texture2D``` is a Unity class containing a 2D array of colours to represent a image.  
