@@ -52,9 +52,9 @@ public class SimpleNode : ExtendedNode {
 	{
 		// Check which output is being requested. 
 		if (port.fieldName == "result1")
-        {
-            // Return precomputed result1 (value + 1)
-            return result1;
+                {
+                     // Return precomputed result1 (value + 1)
+                     return result1;
 		}
 		if (port.fieldName == "result2")
 		{
@@ -99,10 +99,10 @@ public class OutputTerrainMaterialNode : OutputNode
     [Input] public string identifier;
     [Input] public Texture2D texture;
 
-	// Use this for initialization
-	protected override void Init() {
-		base.Init();
-	}
+     // Use this for initialization
+     protected override void Init() {
+         base.Init();
+     }
 
     //this function will be called by the ProceduralManager at the end of execution
     //a function in manager will then be called from this node applying whatever output this node has recieved
