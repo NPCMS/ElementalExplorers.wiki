@@ -160,3 +160,5 @@ All of these types cannot be cast, trying to connect ports with differing types 
 ```ElevationData``` is a class containing a 2D float array (has to be normalized between 0-1 before output), the minimum and maximum height to scale and offset the terrain on output.
 
 ```Texture2D``` is a Unity class containing a 2D array of colours to represent a image.  
+
+Other built in data types e.g. ```float```, ```integer```, ```double``` ports can be connected together as long as they can be cast.
