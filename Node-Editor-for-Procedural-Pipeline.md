@@ -162,3 +162,11 @@ All of these types cannot be cast, trying to connect ports with differing types 
 ```Texture2D``` is a Unity class containing a 2D array of colours to represent a image.  
 
 Other built in data types e.g. ```float```, ```integer```, ```double``` ports can be connected together as long as they can be cast.
+
+# Nodes
+## FetchCorrectBBox
+|             | FetchCorrectBBox                                                                                                                   |
+|-------------|------------------------------------------------------------------------------------------------------------------------------------|
+| Description | Generates a bounding box from a Lat Long pair, where the lat long pair is the bottom left and the width is the offset right and up |
+| Inputs      | Lat (double), Long (double), Width (double)                                                                                        |
+| Outputs     | GlobeBoundingBox                                                                                                                   |
