@@ -27,14 +27,15 @@ This is where individual nodes are implemented. Any node in this folder will be 
 The process for creating a new node is as follows:
 1. Create a new folder for the node: ```Node/myNewNode```
 2. Right click and select ```Create/xNode/Node C# Script```. This creates a new C# script that represents the node and any inputs and outputs.
-3. Open the script and follow the xNode documentation for implementation. To help, below is a commented example node implementation that has a single > float input and 2 float outputs:
+3. Open the script and follow the xNode documentation for implementation. The node must inherit from ExtendedNode for the additional functionality added, or from OutputNode if the node is an output. To help, below is a commented example node implementation that has a single > float input and 2 float outputs:
 ```csharp
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using XNode;
 
-public class SimpleNode : Node {
+public class SimpleNode : ExtendedNode {
 
 	// Use this for initialization
 	protected override void Init() {
@@ -50,31 +51,98 @@ public class SimpleNode : Node {
 	public override object GetValue(NodePort port)
 	{
 		// Check which output is being requested. 
-		// In this node, there aren't any other outputs than "result".
 		if (port.fieldName == "result1")
-		{
-			// Return input value + 1
-			return GetInputValue<float>("value", this.value) + 1;
+        {
+            // Return precomputed result1 (value + 1)
+            return result1;
 		}
 		if (port.fieldName == "result2")
 		{
-			// Return input value - 1
-			return GetInputValue<float>("value", this.value) - 1;
+			// Return precomputed result2 (value - 1)
+			return result2;
 		}
 		// Hopefully this won't ever happen, but we need to return something
 		// in the odd case that the port isn't "result"
 		else return null;
 	}
+
+	//this is where the values are computed
+	//run by the ProceduralManager script when building the pipeline
+	public override void CalculateOutputs(Action<bool> callback)
+	{
+		//get the single input
+		//string is variable name followed by the variable as a fallback
+		//value can be set by the editor if no connection is made, so must be set as the fallback parameter
+		float inputValue = GetInputValue("value", value);
+		result1 = inputValue + 1;
+		result2 = inputValue - 1;
+		//callback when the computation has finished
+		//true if the node successfully executed, false otherwise
+		//false will stop the execution of the pipeline
+		callback.Invoke(true);
+	}
 }
 ```
-These nodes can then be added to the graph and used.
+These nodes can then be added to the graph and used. The callback function allows for asynchronous computation, as long as the callback is from the main thread. 
+
+Here is an example of a simple OutputNode:
+```csharp
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using XNode;
+
+public class OutputTerrainMaterialNode : OutputNode
+{
+    //output nodes should have no output connections, only inputs
+    [Input] public string identifier;
+    [Input] public Texture2D texture;
+
+	// Use this for initialization
+	protected override void Init() {
+		base.Init();
+	}
+
+    //this function will be called by the ProceduralManager at the end of execution
+    //a function in manager will then be called from this node applying whatever output this node has recieved
+    public override void ApplyOutput(ProceduralManager manager)
+    {
+        //calls the set material texture function in the manager, and gets the inputs
+        manager.SetTerrainMaterialTexture(GetInputValue<string>("identifier", identifier), GetInputValue<Texture2D>("texture", texture));
+    }
+
+    //no computation is required so CalculateOutputs instantly calls success
+    public override void CalculateOutputs(Action<bool> callback)
+    {
+        callback.Invoke(true);
+    }
+}
+
+```
+
 
 ## Notes
 ### Styling
 The main styling we are concerned with is changing the colour of various output and input connections. To modify these right click on the graph and select preferences to edit the colours.
 
 ### Previews
-By default only fields are shown, it is possible to add a texture visualisation to a node when relevant and instruction on how to do this can be found here https://github.com/Siccity/xNode/wiki/Node-Editors
+Nodes are also responsible for their own custom GUI. ExtendedNode has a virtual function:
+```csharp
+public virtual void ApplyGUI() { }
+```
+where the node can override and call GUI functions.
+An example of a custom GUI for rendering a preview texture is as follows:
+```csharp
+    public override void ApplyGUI()
+    {
+        base.ApplyGUI();
+
+        EditorGUILayout.LabelField(new GUIContent(preview), GUILayout.Width(128), GUILayout.Height(128));
+    }
+```
+
+Where 'preview' is a Texture2D which was initialised in the CalculateOutputs method.
 
 ### Menus
 When adding a node by default it will appear in the right click menu, it is possible and recommended to embed nodes in sub menus to prevent clutter. To do this read https://github.com/Siccity/xNode/wiki/Nodes at the bottom under Tips the process is explained.
