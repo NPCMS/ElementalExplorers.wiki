@@ -2,7 +2,7 @@
 ## requires:
 - Nvidia CUDA capable GPU
 - Cmake
-- Seems most likely to work on ubuntu
+- Seems most likely to work on Ubuntu 18.04.6 LTS but maybe an older version could work but several libraries like Caffe would need compiling from source instead of apt-get (can't use more recent because apt-get doesn't find caffe) 
 
 ## steps:
 1. clone repo (```git clone https://github.com/ManushB/photo2bldg.git```)
