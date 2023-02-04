@@ -1,0 +1,15 @@
+# Building Photo2Building:
+## requires:
+- Nvidia CUDA capable GPU
+- Cmake
+- Seems most likely to work on ubuntu
+
+## steps:
+1. clone repo (```git clone https://github.com/ManushB/photo2bldg.git```)
+2. checkout standalone commit as opposed to docker (```git checkout c97830```)
+3. open the project in Clion
+4. when opening the project add a debug and release build when prompted
+5. open CMakeLists.txt
+6. for each find_package([package name]) install the package (e.g. qt5, opengl, GLEW, CUDA, Caffe, etc)
+7. after correctly installing each package, the package not found error produced by Cmake should dissapear
+8. once all are installed profit
