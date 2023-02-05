@@ -2,7 +2,7 @@
 ## requires:
 - Nvidia CUDA capable GPU
 - Cmake
-- Seems most likely to work on Ubuntu 18.04 LTS but maybe an older version could work but several libraries like Caffe would need compiling from source instead of apt-get (can't use more recent because apt-get doesn't find caffe) **Update: use 18.04 LTS, otherwise you'll be in compilation hell with various unsupported packages**
+- Seems most likely to work on Ubuntu 18.04 LTS but maybe an older version could work but several libraries like Caffe would need compiling from source instead of apt-get (can't use more recent because apt-get doesn't find caffe) **Update: use 18.04 LTS, otherwise you'll be in compilation hell with various unsupported packages. Update 2: definitely use 18.04 LTS, if you try to compile Caffe, it requires GCC 6 which doesn't exist for any recent versions of Ubuntu. If you add the archive repos to try and force install it from apt it won't do it because the repos lack release files**
 
 
 ## steps:
