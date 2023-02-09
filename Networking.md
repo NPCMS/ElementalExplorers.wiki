@@ -6,7 +6,7 @@ Multiplayer has been implemented using Netcode for GameObjects (NGO) in conjunct
 
 Elemental Explorers will use a 2 player Peer-to-peer (P2P) architecture where one player acts as the host to run the game server.
 
-![Cat](https://github.com/alexelwood14/alexelwood14/blob/main/cat-2734999_1920-5-common-cat-sounds.jpg?raw=true)
+![network architecture diagram](https://github.com/alexelwood14/alexelwood14/blob/main/network-architecture.png?raw=true)
 
 ## Setup Guide
 
