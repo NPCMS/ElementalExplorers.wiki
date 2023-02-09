@@ -2,6 +2,12 @@
 
 Multiplayer has been implemented using Netcode for GameObjects (NGO) in conjunction with Unity Gaming Services (UGS) Relay. NGO was chosen over other platforms for a variety of reasons: integration with USG means that no third party cloud providers are required; it supports fast development iteration as it implements functionality by adding component to GameObjects; it was determined production ready as of Sept 20, 2022 making it a cutting edge technology. A drawback to this is that there is currently less support available due to few community debugging postings.
 
+## Network Architecture
+
+Elemental Explorers will use a 2 player Peer-to-peer (P2P) architecture where one player acts as the host to run the game server.
+
+![Cat](https://github.com/alexelwood14/alexelwood14/blob/main/cat-2734999_1920-5-common-cat-sounds.jpg?raw=true)
+
 ## Setup Guide
 
 The Unity Editor should already be connected to the UGS project but if it is not:
