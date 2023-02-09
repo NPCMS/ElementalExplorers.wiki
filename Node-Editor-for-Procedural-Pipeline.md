@@ -44,6 +44,7 @@ public class SimpleNode : ExtendedNode {
 
 	// define inputs and outputs for the node using the tags
 	[Input] public float value;
+	[Input] public float[] someReferenceCreatedByPipeline;
 	[Output] public float result1;
 	[Output] public float result2;
 	
@@ -53,8 +54,8 @@ public class SimpleNode : ExtendedNode {
 		// Check which output is being requested. 
 		if (port.fieldName == "result1")
                 {
-                     // Return precomputed result1 (value + 1)
-                     return result1;
+                    // Return precomputed result1 (value + 1)
+                    return result1;
 		}
 		if (port.fieldName == "result2")
 		{
@@ -81,9 +82,18 @@ public class SimpleNode : ExtendedNode {
 		//false will stop the execution of the pipeline
 		callback.Invoke(true);
 	}
+
+	//Set any reference values created by the pipeline (e.g. textures, api data) to null
+	//So that garbage collection collects and reduces pipeline size/memory footprint
+	public override void Release()
+	{
+		someReferenceCreatedByPipeline = null;
+        }
 }
 ```
-These nodes can then be added to the graph and used. The callback function allows for asynchronous computation, as long as the callback is from the main thread. 
+These nodes can then be added to the graph and used. The callback function allows for asynchronous computation, as long as the callback is from the main thread.
+
+The ```Release()``` function should set any reference types in the input/output which are created within the pipeline as null. For example, a Material reference in the Assets folder would not have to be set to null as it persists regardless of the pipeline however elevation data which is created by the pipeline should be set to null on any input/output. This clears any references to the object within the pipeline therefore allowing the garbage collector to remove it from memory, avoiding large memory usage and large asset size.
 
 Here is an example of a simple OutputNode:
 ```csharp
