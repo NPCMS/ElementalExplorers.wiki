@@ -4,7 +4,7 @@ Multiplayer has been implemented using Netcode for GameObjects (NGO) in conjunct
 
 ## Network Architecture
 
-Elemental Explorers will use a 2 player Peer-to-peer (P2P) architecture where one player acts as the host to run the game server.
+Elemental Explorers will use a 2 player Peer-to-peer (P2P) architecture where Player 1 acts as the host to run the game server and Player 2 connects to that player. All communication must be routed through the Relay server to avoid issues with directly connected players needing to setup port forwarding and firewall permissions.
 
 ![network architecture diagram](https://github.com/alexelwood14/alexelwood14/blob/main/network-architecture.png?raw=true)
 
