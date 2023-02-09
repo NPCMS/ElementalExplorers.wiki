@@ -16,6 +16,7 @@ The Unity Editor should already be connected to the UGS project but if it is not
 3. Click `Use an existing Unity project ID'
 4. Under `Organizations` select `NPCMS`
 5. Under `Projects` select `ElementalExplorers`
+6. Click `Link project ID`
 
 If you are unable to see the Organization NPCMS in step 3 then your Unity ID may not have correct access. Contact a developer who is a 'Manager' or above in the organisation to check access privileges. 
 
