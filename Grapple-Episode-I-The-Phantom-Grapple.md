@@ -12,3 +12,8 @@
 > - super jump
 > - meathook
 > - if you use 2 hands can fling yourself up but only when grounded
+
+# implementation details
+## Rigidbody
+- player is 1.8m (6ft 😎) high
+- weight is 70kg
