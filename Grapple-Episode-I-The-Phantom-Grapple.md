@@ -1,5 +1,5 @@
 # Todo (non-vr iteration):
-1. basic controls
+1. basic controls (uses a custom XZ drag to sort out )
 1. grapple
 1. swinging
 1. particles
@@ -19,10 +19,11 @@
 ## Player Object (root which has capsule collider)
 - must have Layer set to Ignore Raycast
 - player is 1.8m (6ft 😎) high
+- default GroundedAcceleration is 50
+- default XZ Drag is 50
 
 ## Rigidbody
 - weight is 70kg
-- drag is 20
 
 ## controller
 - default grounded move speed is 3 (m/s)
