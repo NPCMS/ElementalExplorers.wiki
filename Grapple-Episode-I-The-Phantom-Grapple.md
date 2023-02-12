@@ -14,6 +14,14 @@
 > - if you use 2 hands can fling yourself up but only when grounded
 
 # implementation details
-## Rigidbody
+## Player Object (root which has capsule collider)
+- must have Layer set to Ignore Raycast
 - player is 1.8m (6ft 😎) high
+
+## Rigidbody
 - weight is 70kg
+- drag is 20
+
+## controller
+- default grounded move speed is 3 (m/s)
+- default grounded acceleration is 50 (N/s)
