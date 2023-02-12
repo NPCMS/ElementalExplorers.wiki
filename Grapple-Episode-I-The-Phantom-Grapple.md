@@ -1,4 +1,5 @@
 # Todo (non-vr iteration):
+1. basic controls
 1. grapple
 1. swinging
 1. particles
