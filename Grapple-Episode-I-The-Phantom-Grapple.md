@@ -1,5 +1,5 @@
 # Todo (non-vr iteration):
-1. basic controls (uses a custom XZ drag to sort out )
+1. basic controls (uses a custom XZ drag to sort out friction)
 1. grapple
 1. swinging
 1. particles
