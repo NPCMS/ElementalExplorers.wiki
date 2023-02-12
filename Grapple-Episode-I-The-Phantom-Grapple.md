@@ -1,3 +1,9 @@
+# overview
+Basic player controller with 3 components:
+1. basic rigidbody movement
+1. grapple (Doom meathook, launches player towards target)
+1. swinging (spiderman)
+
 # Todo (non-vr iteration):
 1. basic controls (uses a custom XZ drag to sort out friction)
 1. grapple
