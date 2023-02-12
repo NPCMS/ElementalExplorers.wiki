@@ -5,15 +5,13 @@ Basic player controller with 3 components:
 1. swinging (spiderman)
 
 # Todo (non-vr iteration):
-1. basic controls (uses a custom XZ drag to sort out friction)
+1. basic controls (uses a custom XZ drag to sort out friction) ✔
 1. grapple
 1. swinging
-1. particles
+1. particles ✔
 1. sounds
 1. rope animation ✔
 1. grapple model
-1. flinging
-1. ratchet
 
 # more research needed
 1. vertical height gainer
