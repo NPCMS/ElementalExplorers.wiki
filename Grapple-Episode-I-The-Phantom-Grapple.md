@@ -13,15 +13,10 @@ Basic player controller with 3 components:
 1. rope animation ✔
 1. grapple model
 
-# more research needed
-1. vertical height gainer
-> - super jump
-> - meathook
-> - if you use 2 hands can fling yourself up but only when grounded
-
 # implementation details
 ## Player Object (root which has capsule collider)
 - must have Layer set to Ignore Raycast
+- player must have capsule collider (used in ground check)
 - player is 1.8m (6ft 😎) high
 - default GroundedAcceleration is 50
 - default XZ Drag is 50
