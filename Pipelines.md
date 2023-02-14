@@ -17,7 +17,7 @@ The roads pipeline starts off with the terrain pipeline. It sends of queries to 
 - public string name;
 - public float elevation;
 
-Generate game objects is todo. the skeleton code is all there. You can create a vertex path from the list of vec2 we get. Use the Sebastian Lague path creator asset library.
+Generate game objects are completed, it's created using an assets library path creator made by Sebastian Lague. They are not all connected and I still have to snap each individual node to the terrain rather than having the same elevation for the entire road.
 ## Diagram
 
 ![Roads Pipelines](https://james-millan.github.io/assets/RoadsPipeline.png)
