@@ -1,3 +1,9 @@
+# Precompute Architecture (Scale out by design)
+The pipelines will be split into 2 categories, precomputed and runtime. 
+Runtime pipelines will be processed in the game after the player has selected a location, this will in general involve nature.
+Precomputed pipelines will be run and saved to a database (Firestore most likely) and requested when needed from the server. The data will hopefully be processed into chunks then serialized and stored in the firestore. Then when a user selects a level, the relevant chunks will be requested from the server and sent to the game.
+
+
 # Buildings Pipeline
 
 ## Diagram
