@@ -19,3 +19,5 @@ The roads pipeline starts off with the terrain pipeline. It sends of queries to 
 
 Generate game objects is todo. the skeleton code is all there. You can create a vertex path from the list of vec2 we get. Use the Sebastian Lague path creator asset library.
 ## Diagram
+
+![Roads Pipelines](https://james-millan.github.io/assets/RoadsPipeline.png)
