@@ -1,0 +1,26 @@
+# Example Context Free Grammar
+
+**Façade** ::= Entrance Levels Roof
+
+**Entrance** ::= Door | Door Porch | Porch Door
+
+**Door** ::= "glass door" | "metal door" | "wooden door" | "revolving door" | "automatic door" | "sliding door"
+
+**Porch** ::= "concrete porch" | "stone steps" | "ramp"
+
+**Levels** ::= Window | Window Windows
+
+**Window** ::= Large-window | Small-window
+
+**Large-window** ::= "floor-to-ceiling window" | "bay window"
+
+**Small-window** ::= "vertical window" | "horizontal window"
+
+**Roof** ::= Flat-roof | Pitched-roof
+
+**Flat-roof** ::= "flat roof" | "parapet wall"
+
+**Pitched-roof** ::= "gable roof" | "hip roof"
+
+This would probably be a good starting point for a grammar that denotes an office building. I believe that we can have several grammars denoting different types of buildings e.g residential, industrial, Greek doric etc. Then within the pipeline assign the correct grammar to the building data so that it is formed somewhat close to the actual result. I think this can be done by searching for landmarks and gathering information about the landmarks then we have reference point that the rest of the city can be generated. (Think of cities like Bath, Oxford, Edinburgh etc they have similar building styles throughout).
+ 
