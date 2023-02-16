@@ -92,6 +92,7 @@ This is a good example CFG for a detached house. Will need to have multiple for 
 - Malls
 - Department Store
 - Restaurant
+- Apartment building
 
 ## different types of architecture
 
