@@ -81,6 +81,20 @@ This is a good example CFG for a detached house. Will need to have multiple for 
 
 ## Leisure Centre 
 
+### todo
+
+- Detached house
+- Semi-detached house
+- Terrace house
+- Hospitals
+- Police Stations
+- Fire stations
+- Malls
+- Department Store
+- Restaurant
+
+## different types of architecture
+
 # Subdivision
 
 
