@@ -46,4 +46,4 @@ The roads pipeline starts off with the terrain pipeline. It sends of queries to 
 Generate game objects are completed, it's created using an assets library path creator made by Sebastian Lague. They are not all connected and I still have to snap each individual node to the terrain rather than having the same elevation for the entire road.
 ## Diagram
 
-![Roads Pipelines](https://james-millan.github.io/assets/RoadsPipeline.png)
+![Roads Pipelines](https://james-millan.github.io/assets/RoadsPipelinepng)
