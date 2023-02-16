@@ -13,17 +13,19 @@ The implementation is abstractly as follows:
 
 ![image](https://user-images.githubusercontent.com/43220609/217693426-9530d519-85d2-41da-b32b-36ae055fa0ee.png)
 
-3. for each triangle in a given mesh randomly distribute points on this triangle in 3D space (controlled by density)
+3. Compute the total surface area of the mesh so each triangle can scale its number of points to sample based on its size
+
+4. for each triangle in a given mesh randomly distribute points on this triangle in 3D space (controlled by density and surface area)
 
 ![image](https://user-images.githubusercontent.com/43220609/217693655-12a182fa-96be-4dba-acb9-905cb3a9077e.png)
 
 image and method credit: https://dev.to/bogdanalexandru/generating-random-points-within-a-polygon-in-unity-nce
 
-4. filter these points based on the noise texture (this involves sampling the texture applied to the triangle using its UV texture coordinates to preserver the shaders application of the texture and the placement of points)
+5. filter these points based on the noise texture (this involves sampling the texture applied to the triangle using its UV texture coordinates to preserver the shaders application of the texture and the placement of points)
 
 ![image](https://user-images.githubusercontent.com/43220609/217694220-edc7d543-9e03-4e0f-9f71-4df04bae5715.png)
 
-5. instantiate nature assets based on weight at each of these points, then scale the points from local object space to world space to ensure alignment
+6. instantiate nature assets based on weight at each of these points, then scale the points from local object space to world space to ensure alignment
 
 ![image](https://user-images.githubusercontent.com/43220609/217694377-dca34171-19d3-41ba-bcd6-a28df9127e04.png)
 
