@@ -15,7 +15,7 @@ GPU instancing renders duplicates of a specific mesh using a specific material o
 
 ### How to use
 - In the editor for materials, open a material and tick Enable GPU Instancing.
-- For script created meshes, the process is more complicated and involves creating compute buffers and MAT4's to represent the transforms for each of the meshes (unity has a lot of functions built in to help with this process). In code there is also Direct and Indirect instancing methods, they fundamentally do the same thing but indirect requires more work and removes the limit of 1023 instances per call to the function (per draw call). The reason for this is that direct does all the work with compute buffers and GPU communication for you, but as a trade off it uses specific buffer sizes hence the limit on instances.
+- Then for script created meshes, the process is more complicated and involves creating compute buffers and MAT4's to represent the transforms for each of the meshes (unity has a lot of functions built in to help with this process). In code there is also Direct and Indirect instancing methods, they fundamentally do the same thing but indirect requires more work and removes the limit of 1023 instances per call to the function (per draw call). The reason for this is that direct does all the work with compute buffers and GPU communication for you, but as a trade off it uses specific buffer sizes hence the limit on instances.
 
 # Performance comparisons for foliage objects
 Using a Quixel megascan ivy asset and the below settings on the scattering tool:
@@ -42,3 +42,7 @@ Using a Quixel megascan ivy asset and the below settings on the scattering tool:
 103 fps using 25 instancer objects rendering 1023 meshes each except for the final one
 
 ![image](https://user-images.githubusercontent.com/43220609/219486157-87ee23b4-6bf5-4f6e-8db1-3f915638501e.png)
+
+# Helper classes
+As GPU instancing requires a function call every frame, it must be attached to a game object. To abstract the irrelevant detail, 2 classes have been created: DrawMeshInstanceDirect.cs and DrawMeshInstanceIndirect.cs
+They both must be added to a game object and have their setup function called.
