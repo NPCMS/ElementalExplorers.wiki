@@ -1,4 +1,6 @@
-# Example Context Free Grammar
+# Example Context Free Grammars
+
+## Office Building
 
 **Façade** ::= Entrance Levels Roof
 
@@ -25,5 +27,10 @@
 This would probably be a good starting point for a grammar that denotes an office building. We would need an asset library with one or several versions of each of the terminal symbols. I believe that we can have several grammars denoting different types of buildings e.g residential, industrial, Greek doric etc. Then within the pipeline assign the correct grammar to the building data so that it is formed somewhat close to the actual result. I think this can be done by searching for landmarks and gathering information about the landmarks then we have reference point that the rest of the city can be generated. (Think of cities like Bath, Oxford, Edinburgh etc they have similar building styles throughout).
 
 
+## Residential Building
+
+## Office Building
 # Subdivision
+
+
  
