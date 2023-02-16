@@ -29,25 +29,25 @@ This would probably be a good starting point for a grammar that denotes an offic
 
 ## Residential Building
 
-**Façade ** ::= Entrance Levels Roof
+**Façade** ::= Entrance Levels Roof
 
-**Entrance ** ::= Door | Door Porch | Porch Door
+**Entrance** ::= Door | Door Porch | Porch Door
 
-**Door ** ::= "wooden door" | "glass door" | "metal door" | "French door"
+**Door** ::= "wooden door" | "glass door" | "metal door" | "French door"
 
-**Porch ** ::= "covered porch" | "front stoop" | "wraparound porch"
+**Porch** ::= "covered porch" | "front stoop" | "wraparound porch"
 
-**Levels ** ::= Window | Window Levels
+**Levels** ::= Window | Window Levels
 
-**Window ** ::= Large-window | Small-window
+**Window** ::= Large-window | Small-window
 
 **Large-window** ::= "bay window" | "picture window"
 
 **Small-window** ::= "casement window" | "double-hung window"
 
-**Roof ** ::= Gable-roof | Hip-roof
+**Roof** ::= Gable-roof | Hip-roof
 
-**Gable-roof ** ::= "pitched roof"  Dormer
+**Gable-roof** ::= "pitched roof"  Dormer
 
 **Dormer** ::= "gabled" | "hip" | "eyebrow" | "shed" | "segmental"
 
@@ -57,23 +57,23 @@ This is a good example CFG for a detached house. Will need to have multiple for 
 
 ## School Building
 
-**Façade ** ::= Entrance Levels Roof
+**Façade** ::= Entrance Levels Roof
 
-**Entrance ** ::= Door | Door Canopy | Canopy Door
+**Entrance** ::= Door | Door Canopy | Canopy Door
 
-**Door ** ::= "glass door" | "metal door" | "wooden door" | "double door"
+**Door** ::= "glass door" | "metal door" | "wooden door" | "double door"
 
-**Canopy ** ::= "awning" | "covered entrance"
+**Canopy** ::= "awning" | "covered entrance"
 
-**Levels ** ::= Window | Window Levels
+**Levels** ::= Window | Window Levels
 
-**Window ** ::= Large-window | Small-window
+**Window** ::= Large-window | Small-window
 
 **Large-window** ::= "floor-to-ceiling window" | "bay window"
 
-**Small-window ** ::= "fixed window" | "louvered window"
+**Small-window** ::= "fixed window" | "louvered window"
 
-**Roof ** ::= Flat-roof | Pitched-roof
+**Roof** ::= Flat-roof | Pitched-roof
 
 **Flat-roof** ::= "flat roof" | "parapet wall"
 
