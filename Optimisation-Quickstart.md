@@ -24,12 +24,12 @@ Using a Quixel megascan ivy asset and the below settings on the scattering tool:
 
 ## Overview
 
-| Data              | Static Batching | GPU Direct | GPU Indirect |   |
-|-------------------|-----------------|------------|--------------|---|
-| fps               | ~27             | ~103       |              |   |
-| frame time        | 36.5ms          | 9.7ms      |              |   |
-| batches           | 738             | 228        |              |   |
-| saved by batching | 73953           | 73776      |              |   |
+| Data              | Static Batching | GPU Direct Instancing | 
+|-------------------|-----------------|------------|
+| fps               | ~27             | ~103       |
+| frame time        | 36.5ms          | 9.7ms      |
+| batches           | 738             | 228        |
+| saved by batching | 73953           | 73776      |
 
 ## Static batching
 
@@ -44,5 +44,5 @@ Using a Quixel megascan ivy asset and the below settings on the scattering tool:
 ![image](https://user-images.githubusercontent.com/43220609/219486157-87ee23b4-6bf5-4f6e-8db1-3f915638501e.png)
 
 # Helper classes
-As GPU instancing requires a function call every frame, it must be attached to a game object. To abstract the irrelevant detail, 2 classes have been created: DrawMeshInstanceDirect.cs and DrawMeshInstanceIndirect.cs
-They both must be added to a game object and have their setup function called.
+As GPU instancing requires a function call every frame, it must be attached to a game object. To abstract the irrelevant detail, a class have been created: DrawMeshInstanceDirect.cs
+To use, create a game object and add the script as a component, then call the Setup() method. Ensure that the material has GPU instancing enabled (under advanced) and enter play mode to see the instances.
