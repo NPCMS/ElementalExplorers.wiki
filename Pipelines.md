@@ -9,9 +9,21 @@ Precomputed pipelines will be run and saved to a database (Firestore most likely
 
 # Buildings Pipeline
 
+## Explanation
+The buildings pipeline starts off with the terrain pipeline. It sends of queries to the overpass kumi API to get the building data. This includes nodes, ways and relations. Then in the generate roads classes node, we generate data objects with the following info :
+
+- public List<Vector2> footprint;
+- public Vector2[][] holes;
+- public Vector2 center;
+- public string name;
+- public float elevation;
+
 ## Diagram
 
 # Terrain Pipeline
+
+## Explanation
+The terrain pipeline fetches a bounding box given long/lat coordinates and a width. It then finds the elevation data of this bounding box from OpenTopography. Also uses Bing water mask and satellite to generate a nice looking texture on the terrain. The elevation is then normalised an upsampled.
 
 ## Diagram
 
