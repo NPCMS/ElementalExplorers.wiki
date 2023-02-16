@@ -29,6 +29,30 @@ This would probably be a good starting point for a grammar that denotes an offic
 
 ## Residential Building
 
+Facade ::= Entrance Levels Roof
+
+Entrance ::= Door | Door Porch | Porch Door
+
+Door ::= "wooden door" | "glass door" | "metal door" | "french door"
+
+Porch ::= "covered porch" | "front stoop" | "wraparound porch"
+
+Levels ::= Window | Window Windows
+
+Window ::= Large-window | Small-window
+
+Large-window ::= "bay window" | "picture window"
+
+Small-window ::= "casement window" | "double-hung window"
+
+Roof ::= Gable-roof | Hip-roof
+
+Gable-roof ::= "pitched roof"  Dormer
+
+Dormer ::= "gabled" | "hip" | "eyebrow" | "shed" | "segmental"
+
+Hip-roof ::= "hip roof" | "dormer window"
+
 ## Office Building
 # Subdivision
 
