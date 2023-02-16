@@ -10,7 +10,7 @@
 
 **Porch** ::= "concrete porch" | "stone steps" | "ramp"
 
-**Levels** ::= Window | Window Windows
+**Levels** ::= Window | Window Levels
 
 **Window** ::= Large-window | Small-window
 
@@ -29,31 +29,58 @@ This would probably be a good starting point for a grammar that denotes an offic
 
 ## Residential Building
 
-Facade ::= Entrance Levels Roof
+**Façade **::= Entrance Levels Roof
 
-Entrance ::= Door | Door Porch | Porch Door
+**Entrance **::= Door | Door Porch | Porch Door
 
-Door ::= "wooden door" | "glass door" | "metal door" | "french door"
+**Door **::= "wooden door" | "glass door" | "metal door" | "French door"
 
-Porch ::= "covered porch" | "front stoop" | "wraparound porch"
+**Porch **::= "covered porch" | "front stoop" | "wraparound porch"
 
-Levels ::= Window | Window Windows
+**Levels **::= Window | Window Levels
 
-Window ::= Large-window | Small-window
+**Window **::= Large-window | Small-window
 
-Large-window ::= "bay window" | "picture window"
+**Large-window** ::= "bay window" | "picture window"
 
-Small-window ::= "casement window" | "double-hung window"
+**Small-window** ::= "casement window" | "double-hung window"
 
-Roof ::= Gable-roof | Hip-roof
+**Roof **::= Gable-roof | Hip-roof
 
-Gable-roof ::= "pitched roof"  Dormer
+**Gable-roof **::= "pitched roof"  Dormer
 
-Dormer ::= "gabled" | "hip" | "eyebrow" | "shed" | "segmental"
+**Dormer** ::= "gabled" | "hip" | "eyebrow" | "shed" | "segmental"
 
-Hip-roof ::= "hip roof" | "dormer window"
+**Hip-roof** ::= "hip roof" | "dormer window"
 
-## Office Building
+This is a good example CFG for a detached house. Will need to have multiple for semi-detached, terraced, apartment complex. Then one type of grammar for each architectural style. This can be used to generate a matrix with columns being architectures and rows being types of building.
+
+## School Building
+
+**Façade **::= Entrance Levels Roof
+
+**Entrance **::= Door | Door Canopy | Canopy Door
+
+**Door **::= "glass door" | "metal door" | "wooden door" | "double door"
+
+**Canopy **::= "awning" | "covered entrance"
+
+**Levels **::= Window | Window Levels
+
+**Window **::= Large-window | Small-window
+
+**Large-window** ::= "floor-to-ceiling window" | "bay window"
+
+**Small-window **::= "fixed window" | "louvered window"
+
+**Roof **::= Flat-roof | Pitched-roof
+
+**Flat-roof** ::= "flat roof" | "parapet wall"
+
+**Pitched-roof** ::= "gable roof" | "hip roof" | "monitor roof"
+
+## Leisure Centre 
+
 # Subdivision
 
 
