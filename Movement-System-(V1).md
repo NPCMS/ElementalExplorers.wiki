@@ -92,6 +92,13 @@ Our user feedback was that the swinging feels good and the pendulum motion was t
 
 ## Iteration 2
 
-## Iteration 2
+## Iteration 3
 
 ## Attempts to lower the skills floor and ceiling
+
+### Lock-on
+
+### Aim-assist
+
+### Limiting max speed
+
