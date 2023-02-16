@@ -20,6 +20,8 @@ The buildings pipeline starts off with the terrain pipeline. It sends of queries
 
 ## Diagram
 
+![Building Pipelines](https://james-millan.github.io/assets/BuildingPipeline.png)
+
 # Terrain Pipeline
 
 ## Explanation
