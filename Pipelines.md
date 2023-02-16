@@ -27,6 +27,9 @@ The terrain pipeline fetches a bounding box given long/lat coordinates and a wid
 
 ## Diagram
 
+![Terrain Pipelines](https://james-millan.github.io/assets/TerrainPipeline.png)
+
+
 # Roads Pipeline
 
 ## Explanation
