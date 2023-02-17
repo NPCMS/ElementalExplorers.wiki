@@ -115,6 +115,26 @@ This is a good example CFG for a detached house. Will need to have multiple for 
 
 ## Fire station
 
+**Fire station** ::= Facade Garage
+
+**Facade** ::= Entrance Levels Roof
+
+**Entrance** ::= 
+
+**Levels** ::= Level | Level Levels
+
+**Level** ::= 
+
+**Roof** ::= flat-roof | pitched-roof
+
+**Flat-roof** ::= "flat-roof" | "parapet-wall"
+
+**pitched roof** ::= "gable-roof" | "hip-roof"
+
+**Garage** ::= Unit | Unit Garage
+
+**Unit** ::= "normal-door" "flat-roof"
+
 ### todo
 
 - Detached house
