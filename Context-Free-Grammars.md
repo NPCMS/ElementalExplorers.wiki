@@ -81,18 +81,50 @@ This is a good example CFG for a detached house. Will need to have multiple for 
 
 ## Leisure Centre 
 
+## Hospitals
+
+**Facade** ::= Entrance "Sign" Levels Roof
+
+**Entrance** ::= Door | Door Canopy
+
+**Levels** ::= Level | Level Levels
+
+**Level** ::= Window | "Empty" | Window Level | "Empty" Level
+
+**Window** ::= "floor-to-ceiling-window" | "fixed-window"
+
+**Door** ::= "glass-door" | "sliding-glass-door"
+
+**Canopy** ::= "Large-canopy" | "Small-canopy"
+
+## Apartment
+
+**Facade** ::= Entrance Levels Roof
+
+**Entrance** ::= Door | Door Canopy | Door "Elevated ground" | Door Canopy "Elevated ground"
+
+**Levels** ::= Level | Level Levels
+
+**Level** ::= Window | Window Level
+
+**Window** ::= "floor-to-ceiling-window" | "fixed-window"
+
+**Door** ::= "normal-door" | "sliding-door" | "revolving-door"
+
+**Roof** ::= "flat-roof" | "parapet wall"
+
+## Fire station
+
 ### todo
 
 - Detached house
 - Semi-detached house
 - Terrace house
-- Hospitals
 - Police Stations
 - Fire stations
 - Malls
 - Department Store
 - Restaurant
-- Apartment building
 
 ## different types of architecture
 
