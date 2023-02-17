@@ -167,6 +167,22 @@ This is a good example CFG for a detached house. Will need to have multiple for 
 
 **Unit** ::= "normal-door" "flat-roof"
 
+## Department Store
+
+**Facade** ::= Entrance Levels Roof
+
+**Entrance** ::= Door | Canopy Door
+
+**Door** ::= "manual-door" | "sliding-door"
+
+**Canopy** ::= "small-canopy" | "large-canopy"
+
+**Levels** ::= Level | Level Levels
+
+**Level** ::= "Empty" | Window | "Empty" Level | Window Level
+
+**Roof** ::= 
+
 ### todo
 
 - Terrace house
@@ -174,6 +190,7 @@ This is a good example CFG for a detached house. Will need to have multiple for 
 - Malls
 - Department Store
 - Restaurant
+- Supermaket
 
 ## different types of architecture
 
