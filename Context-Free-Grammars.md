@@ -113,13 +113,17 @@ This is a good example CFG for a detached house. Will need to have multiple for 
 
 **Roof** ::= "flat-roof" | "parapet wall"
 
+**Canopy** ::= "large-canopy" | "small-canopy"
+
 ## Fire station
 
 **Fire station** ::= Facade Garage
 
 **Facade** ::= Entrance Levels Roof
 
-**Entrance** ::= 
+**Entrance** ::= "Door" | "Door" Canopy
+
+**Canopy** ::= "large-canopy" | "small-canopy"
 
 **Levels** ::= Level | Level Levels
 
