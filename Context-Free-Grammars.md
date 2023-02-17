@@ -123,7 +123,7 @@ This is a good example CFG for a detached house. Will need to have multiple for 
 
 **Levels** ::= Level | Level Levels
 
-**Level** ::= 
+**Level** ::= "Window" | "Empty" | "Window" Level | "Empty" Level
 
 **Roof** ::= flat-roof | pitched-roof
 
