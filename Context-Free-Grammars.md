@@ -169,8 +169,6 @@ This is a good example CFG for a detached house. Will need to have multiple for 
 
 ### todo
 
-- Detached house
-- Semi-detached house
 - Terrace house
 - Police Stations
 - Malls
@@ -181,5 +179,7 @@ This is a good example CFG for a detached house. Will need to have multiple for 
 
 # Subdivision
 
+# Implementation
 
+We can create a generic abstract parser class and then implement different parsers for different building types. Based on the input data we can use the strategy pattern to decide which parser we want to use to construct and texture the building
  
