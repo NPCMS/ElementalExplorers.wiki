@@ -181,7 +181,9 @@ This is a good example CFG for a detached house. Will need to have multiple for 
 
 **Level** ::= "Empty" | Window | "Empty" Level | Window Level
 
-**Roof** ::= 
+**Window** ::= "floor-to-ceiling-window" | "fixed-window"
+
+**Roof** ::= "gable-roof" | "flat-roof"
 
 ### todo
 
@@ -190,7 +192,7 @@ This is a good example CFG for a detached house. Will need to have multiple for 
 - Malls
 - Department Store
 - Restaurant
-- Supermaket
+- Supermarket
 
 ## different types of architecture
 
