@@ -207,6 +207,8 @@ This is a good example CFG for a detached house. Will need to have multiple for 
 - Police Stations
 - Malls
 - Restaurant
+- Church
+- Mosque
 
 ## different types of architecture
 
