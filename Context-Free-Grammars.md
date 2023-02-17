@@ -190,7 +190,6 @@ This is a good example CFG for a detached house. Will need to have multiple for 
 - Terrace house
 - Police Stations
 - Malls
-- Department Store
 - Restaurant
 - Supermarket
 
