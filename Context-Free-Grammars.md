@@ -27,7 +27,7 @@
 This would probably be a good starting point for a grammar that denotes an office building. We would need an asset library with one or several versions of each of the terminal symbols. I believe that we can have several grammars denoting different types of buildings e.g residential, industrial, Greek doric etc. Then within the pipeline assign the correct grammar to the building data so that it is formed somewhat close to the actual result. I think this can be done by searching for landmarks and gathering information about the landmarks then we have reference point that the rest of the city can be generated. (Think of cities like Bath, Oxford, Edinburgh etc they have similar building styles throughout).
 
 
-## Residential Building
+## Detached House
 
 **Façade** ::= Entrance Levels Roof
 
@@ -54,6 +54,34 @@ This would probably be a good starting point for a grammar that denotes an offic
 **Hip-roof** ::= "hip roof" | "dormer window"
 
 This is a good example CFG for a detached house. Will need to have multiple for semi-detached, terraced, apartment complex. Then one type of grammar for each architectural style. This can be used to generate a matrix with columns being architectures and rows being types of building.
+
+## Semi-detached
+
+**Facade** ::= Entrance Levels Roof Entrance Levels Roof
+
+**Entrance** ::= Door | Door Porch | Porch Door
+
+**Door** ::= "wooden door" | "glass door" | "metal door" | "French door"
+
+**Porch** ::= "covered porch" | "front stoop" | "wraparound porch"
+
+**Levels** ::= Level | Level Levels
+
+**Level** ::= "Empty" | Window | "Empty" Level | Window Level
+
+**Window** ::= Large-window | Small-window
+
+**Large-window** ::= "bay window" | "picture window"
+
+**Small-window** ::= "casement window" | "double-hung window"
+
+**Roof** ::= Gable-roof | Hip-roof
+
+**Gable-roof** ::= "pitched roof"  Dormer
+
+**Dormer** ::= "gabled" | "hip" | "eyebrow" | "shed" | "segmental"
+
+**Hip-roof** ::= "hip roof" | "dormer window"
 
 ## School Building
 
