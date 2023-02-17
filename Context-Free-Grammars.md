@@ -169,7 +169,7 @@ This is a good example CFG for a detached house. Will need to have multiple for 
 
 ## Department Store
 
-**Facade** ::= Entrance Levels Roof
+**Facade** ::= Entrance "Sign" Levels Roof
 
 **Entrance** ::= Door | Canopy Door
 
@@ -184,6 +184,20 @@ This is a good example CFG for a detached house. Will need to have multiple for 
 **Window** ::= "floor-to-ceiling-window" | "fixed-window"
 
 **Roof** ::= "gable-roof" | "flat-roof"
+
+## Supermarket
+
+**Facade** ::= "Car-park" Entrance "Sign" Levels Roof
+
+**Entrance** ::= Canopy Door
+
+**Canopy** ::= "large-canopy" | "small-canopy"
+
+**Door** ::= "normal-door" | "sliding door"
+
+**Levels** ::= Level | Level Levels
+
+**Level** ::= 
 
 ### todo
 
