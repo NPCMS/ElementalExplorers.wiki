@@ -10,6 +10,10 @@ When a player reaches a checkpoint it sends a RPC call to the server (through th
 
 The race manager can be spawned at any time so the checkpoints aren't always loaded into the scene yet. If there are no checkpoint it adds a callback to onscenechanged to retry adding checkpoints.
 
+## HUD interaction
+
+(Assuming players are spawned after the race controller) the player's hud controller attaches creates a reference to itself in the race manager so that when the race state changes a call is made to the player hud, reflecting the change in race state.
+
 ## Future Implementations
 
 A lot of the difficulty comes from the race manager and the checkpoints loading in at different times. In the future, while the world is being generated the race manager would be initialised and any checkpoints would be created after it. This would simplify the code significantly because each checkpoint could instead register itself with the manager and the async problems would be entirely removed
