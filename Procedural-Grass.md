@@ -12,7 +12,7 @@ Therefore, a different system may need to be utilised if memory overhead becomes
 
 # Performance tests
 
-A standardised scene is created to test the grass. There is a WIDTH/WIDTH plane with a density of X and a random jitter and rotation to mimic player conditions. All randomness will be deterministic with a constant seed to reduce and performance differences between specific layouts. The code will be run in editor and analysed in the profiler, with the 'Other' tab removed to ignore possible editor overhead.
+A standardised scene is created to test the grass. There is a 1000/1000 plane with a density of 1 and a random jitter and rotation to mimic player conditions. This results in a total of 1000000 instances which will be less than the total density of the terrain (so higher memory) but less than would be rendered on screen at once (possibly lower CPU/GPU time). All randomness will be deterministic with a constant seed to reduce and performance differences between specific layouts. The code will be run in editor and analysed in the profiler, with the 'Other' tab removed to ignore possible editor overhead.
 
 To reduce editor overhead further, all lighting/rendering options in editor window will be disabled and no object will be selected, as sometimes selecting particular objects reduces performance.
 
