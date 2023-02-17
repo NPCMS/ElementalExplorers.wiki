@@ -16,6 +16,8 @@ A standardised scene is created to test the grass. There is a WIDTH/WIDTH plane 
 
 To reduce editor overhead further, all lighting/rendering options in editor window will be disabled and no object will be selected, as sometimes selecting particular objects reduces performance.
 
+The player will also be run maximised on the 1920x1080 monitor on the lab machines.
+
 The camera will be above the grass to reduce overdraw and make sure all of the grass is contained within the frustum as no culling should be a part of the optimisation.
 
 I will attempt to profile:
