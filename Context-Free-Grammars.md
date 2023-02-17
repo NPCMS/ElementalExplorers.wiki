@@ -181,5 +181,6 @@ This is a good example CFG for a detached house. Will need to have multiple for 
 
 # Implementation
 
-We can create a generic abstract parser class and then implement different parsers for different building types. Based on the input data we can use the strategy pattern to decide which parser we want to use to construct and texture the building
- 
+We can create a generic abstract parser class and then implement different parsers for different building types. Based on the input data we can use the strategy pattern to decide which parser we want to use to construct and texture the building.
+
+![image](https://user-images.githubusercontent.com/62845162/219682055-14e8ec37-8a7d-460a-a076-de901df9f6d7.png)
