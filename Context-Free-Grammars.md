@@ -225,3 +225,5 @@ We can create a generic abstract parser class and then implement different parse
 Potential idea is to have a general building class since the overall cfg for each building tends to be similar. When it is changed we can override parts? For different types of windows, roofs etc, when instantiating the class we can use the enums as a mask?
 
 The building could have a virtual parse method. Each inherited class could then override it.
+
+Research needed into design patterns to make sure code is not messy. Potentially factory or strategy pattern?
