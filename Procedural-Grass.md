@@ -36,3 +36,15 @@ I have currently opted for a system using Graphics.DrawMeshInstancedIndirect. It
 
 The benefit of this system over other instancing is that all data is kept within the GPU as shown in the system diagram below:
 
+![GrassInstancing drawio](https://user-images.githubusercontent.com/78446917/219975044-1b8f53e0-6355-4a11-89ac-d783f1e14785.png)
+
+The only data sent from CPU to GPU is the initial parameters, updates of the camera orientation for culling and positioning and the mesh/material. The rest is contained by the GPU and not accessed directly by the CPU, only through command calls like Dispatch.
+
+The initial parameters are set on the compute shader at the start (e.g. grass size, mask/clumping textures etc.). On each frame, the MeshPropertiesBuffer append buffer's counter is set to 0, effectively clearing the buffer. Then, camera orientation is sent and the compute shader is dispatched to update the buffer containing the orientation of the grass instances. As the number of instances could be variable (depending on the number culled), the CopyCount function is called and the gpu copies the number of instances in the counter to the ArguementBuffer. This avoids the CPU having to read the data to get the count as moving data from CPU <-> GPU is inefficient.
+
+The CPU then calls for the meshes to be drawn, providing a mesh and a material. The GPU takes the argument buffer and the property buffer and draws all of the grass in one draw call.
+
+## Optimisations
+
+The current optimisations being considered are as follows:
+* LODs. Not sure most efficient way to do this, could be by doubling the buffers 
