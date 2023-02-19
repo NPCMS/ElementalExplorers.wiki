@@ -36,7 +36,7 @@ I have currently opted for a system using Graphics.DrawMeshInstancedIndirect. It
 
 The benefit of this system over other instancing is that all data is kept within the GPU as shown in the system diagram below:
 
-![GrassInstancing drawio](https://user-images.githubusercontent.com/78446917/219975044-1b8f53e0-6355-4a11-89ac-d783f1e14785.png)
+![GrassInstancing](https://user-images.githubusercontent.com/78446917/219977023-faa58b20-c56a-49bf-bc76-6329cd7757b0.jpg)
 
 The only data sent from CPU to GPU is the initial parameters, updates of the camera orientation for culling and positioning and the mesh/material. The rest is contained by the GPU and not accessed directly by the CPU, only through command calls like Dispatch.
 
@@ -47,4 +47,23 @@ The CPU then calls for the meshes to be drawn, providing a mesh and a material. 
 ## Optimisations
 
 The current optimisations being considered are as follows:
-* LODs. Not sure most efficient way to do this, could be by doubling the buffers 
+* LODs. Not sure most efficient way to do this, could be by having buffers and sending another DrawMeshInstancedIndirect call for each LOD, not sure if you can specify sub-mesh per instance.
+* Variable density. Right now the density is constant, however as long as the positions are constant you could decrease the density with distance without it being very visible to the player due to occlusion from grass in-front. This could be done simply by skipping every other position after a certain distance, halving the density.
+* Efficient frustum culling. 
+
+### Frustum Culling
+Currently, all grass in a square grid around the camera is considered. Each cell in that grid is tested whether or not it is in the frustum (dot product with the camera forward) and is discarded if not. This means over half of the cells end up being discarded. Although I believe the compute shader is not the bottleneck of the of the system, this could make other optimisations like variable density easier to implement.
+
+The difficulty with this algorithm is that each calculation is stateless and independent.
+
+Pseudocode for a culling function. Camera orientation is given as a 4x4 matrix to simplify, however in practice this would most likely be the camera position, forward vector and right vector independently.
+```
+float2 GetCellPosition(uint index, float4x4 cameraOrientation, float fov, float cellSize)
+{
+    cellPosition = position of cell at given index within the frustum (possibly with density depending on distance)
+}
+```
+
+The diagram below shows a visual for frustum culling:
+![FrustumCulling](https://user-images.githubusercontent.com/78446917/219977013-2ffb49fb-83a6-4f5e-92c9-8dc58acd3bb8.jpg)
+
