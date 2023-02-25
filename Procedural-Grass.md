@@ -3,13 +3,6 @@
 The grass is rendered currently using alpha clipped billboards. As the grass is short and below the player's height, there is little overdraw and results in denser grass than the single strand method for the same performance.
 The grass shader has custom translucent lighting and takes in a texture to tint the grass different colours depending on it's view position and another dynamic texture for vertex displacement in respect to the wind.
 
-# Merged Mesh System
-
-The current grass system places the grass on the terrain and masks it using a Compute shader in the node pipeline. Grass is then split into chunks of a small size and all the meshes are merged into one mesh renderer (or multiple if LODs are used).
-This is performant however has a massive memory overhead. A scene with grass at a density of 3 and no LODs will be around 4GB large at 500x500, and 14GB at 1000x1000. This would be even larger in non-urban areas.
-
-Therefore, a different system may need to be utilised if memory overhead becomes a problem.
-
 # Performance tests
 
 A standardised scene is created to test the grass. There is a 1000/1000 plane with a density of 1 and the grass has a random position and rotation to mimic player conditions. This results in a total of 1000000 instances which will be less than the total density of the terrain (so higher memory) but less than would be rendered on screen at once (possibly lower CPU/GPU time). All randomness will be deterministic with a constant seed to reduce and performance differences between specific layouts. The code will be run in editor and analysed in the profiler, with the 'Other' tab removed to ignore possible editor overhead.
