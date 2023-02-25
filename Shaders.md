@@ -27,7 +27,9 @@ Same as above except not alpha clipped.
 
 ### GrassBillboardInstanced
 
-Same features as VegetationInstanced however smoothness and normal vary with distance to reduce aliasing.
+Same features as VegetationInstanced however smoothness and normal vary with distance to reduce aliasing. Also takes a world space tint texture for colour variation.
+
+This shader is designed for grass, but can most likely be repurposed for any very high density foliage.
 
 ### GrassSolidInstanced
 
