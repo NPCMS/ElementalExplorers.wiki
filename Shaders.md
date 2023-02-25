@@ -1,8 +1,6 @@
-# Shaders
-
 This page will document any shaders and their general use.
 
-## Translucency Shaders
+# Translucency Shaders
 
 These shaders all have 3 translucency parameters:
 * TranslucencyScale is the colour of the translucent light.
