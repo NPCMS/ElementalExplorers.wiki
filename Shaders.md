@@ -21,7 +21,7 @@ Features:
 
 Alpha-clipped shader for wind-effected vegetation with translucency.
 
-### VegetationInstancedSolid
+### VegetationSolidInstanced
 
 Same as above except not alpha clipped.
 
