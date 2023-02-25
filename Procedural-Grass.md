@@ -50,20 +50,3 @@ The current optimisations being considered are as follows:
 * LODs. Not sure most efficient way to do this, could be by having buffers and sending another DrawMeshInstancedIndirect call for each LOD, not sure if you can specify sub-mesh per instance.
 * Variable density. Right now the density is constant, however as long as the positions are constant you could decrease the density with distance without it being very visible to the player due to occlusion from grass in-front. This could be done simply by skipping every other position after a certain distance, halving the density.
 * Efficient frustum culling. 
-
-### Frustum Culling
-Currently, all grass in a square grid around the camera is considered. Each cell in that grid is tested whether or not it is in the frustum (dot product with the camera forward) and is discarded if not. This means over half of the cells end up being discarded. Although I believe the compute shader is not the bottleneck of the of the system, this could make other optimisations like variable density easier to implement.
-
-The difficulty with this algorithm is that each calculation is stateless and independent.
-
-Pseudocode for a culling function. Camera orientation is given as a 4x4 matrix to simplify, however in practice this would most likely be the camera position, forward vector and right vector independently.
-```
-float2 GetCellPosition(uint index, float4x4 cameraOrientation, float fov, float cellSize)
-{
-    cellPosition = position of cell at given index within the frustum (possibly with density depending on distance)
-}
-```
-
-The diagram below shows a visual for frustum culling:
-![FrustumCulling](https://user-images.githubusercontent.com/78446917/219977013-2ffb49fb-83a6-4f5e-92c9-8dc58acd3bb8.jpg)
-
