@@ -6,16 +6,6 @@
 
 ['prison', 'yes', 'civic', 'school', 'church', 'apartments', 'residential', 'service', 'garages', 'terrace', 'retail', 'shelter', 'office', 'train_station', 'roof', 'signal_box', 'industrial', 'shed', 'garage', 'hotel', 'public', 'house', 'venue', 'semidetached_house', 'commercial', 'no', 'warehouse', 'railway_station', 'construction', 'pub', 'kindergarten', 'detached', 'bungalow']
 
-
-** Process exited - Return Code: 0 **
-Press Enter to exit terminal
-
-** Process exited - Return Code: 0 **
-Press Enter to exit terminal
-
-
-** Process exited - Return Code: 0 **
-Press Enter to exit terminal
 ## Amenity
 * townhall
 * place_of_worship
