@@ -8,6 +8,8 @@ Elemental Explorers will use a 2 player Peer-to-peer (P2P) architecture where Pl
 
 ![network architecture diagram](https://github.com/alexelwood14/alexelwood14/blob/main/network-architecture.png?raw=true)
 
+Connection management is adapted from the [Unity Boss Room example](https://github.com/Unity-Technologies/com.unity.multiplayer.samples.coop/tree/v2.0.4) which uses a finite state machine to leverage polymorphism to uniquely handle all NetworkManager events.
+
 ## Setup Guide
 
 The Unity Editor should already be connected to the UGS project but if it is not:
