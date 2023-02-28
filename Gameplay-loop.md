@@ -10,6 +10,8 @@ When a player reaches a checkpoint it sends a RPC call to the server (through th
 
 The race manager can be spawned at any time so the checkpoints aren't always loaded into the scene yet. If there are no checkpoint it adds a callback to onscenechanged to retry adding checkpoints.
 
+![Scene Loop](https://github.com/alexelwood14/alexelwood14/blob/main/gameplay-loop.png?raw=true)
+
 ## HUD interaction
 
 (Assuming players are spawned after the race controller) the player's hud controller attaches creates a reference to itself in the race manager so that when the race state changes a call is made to the player hud, reflecting the change in race state.
