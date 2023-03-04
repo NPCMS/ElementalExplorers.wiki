@@ -32,4 +32,18 @@ The terrain data is serialisable from the pipeline. Take height data and flatten
 3. Change the pipeline to TiledPipeline and press play to save the tiles to disk. This will take a while. You will know it's finished when the iterations reach 0.
 4. Now you can load the tiles as many times as you like on that computer. Change the pipeline to LoadPipeline and press play to load every tile in the queue.
 
+## Example
+
+Parameters for saving:
+
+
+<img width="452" alt="Screenshot 2023-03-04 180601" src="https://user-images.githubusercontent.com/78446917/222921829-7872f250-064b-4af2-baff-f612fe8ae438.png">
+
+After pressing play, parameters for loading:
+
+
+<img width="451" alt="Screenshot 2023-03-04 180709" src="https://user-images.githubusercontent.com/78446917/222921864-9bdd8121-5047-4b91-ac60-b8931daa099c.png">
+
+Pressing play should then load in the tiles from file.
+
 No more than 16 tiles should be used for the grass to work and should make a larger square/rectangle (e.g. 3x3).
