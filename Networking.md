@@ -8,7 +8,7 @@ Elemental Explorers will use a 2 player Peer-to-peer (P2P) architecture where Pl
 
 ![network architecture diagram](https://github.com/alexelwood14/alexelwood14/blob/main/network-architecture.png?raw=true)
 
-Connection management is adapted from the [Unity Boss Room example](https://github.com/Unity-Technologies/com.unity.multiplayer.samples.coop/tree/v2.0.4) which uses a finite state machine to leverage polymorphism to uniquely handle all NetworkManager events.
+Connection management is adapted from the [Unity Boss Room example](https://github.com/Unity-Technologies/com.unity.multiplayer.samples.coop/tree/v2.0.4) which uses a finite state machine (FSM) to leverage polymorphism to uniquely handle all NetworkManager events depending on the context in which they happen.
 
 ## Setup Guide
 
@@ -24,7 +24,7 @@ If you are unable to see the Organization NPCMS in step 4 then your Unity ID may
 
 ## Required Packages
 
-- Netcode for GameObjects (Must be version 1.1.0. Older versions are incompatible with our implementation)
+- Netcode for GameObjects (Must be version 1.2.0. Older versions are incompatible with our implementation)
 - Multiplayer Tools
 - Relay
 - [ClientNetworkTransform](https://docs-multiplayer.unity3d.com/netcode/current/components/networktransform/index.html#:~:text=that%20is%2C%20interpolation-,ClientNetworkTransform,-%23) (Installed as a GitHub Package)
