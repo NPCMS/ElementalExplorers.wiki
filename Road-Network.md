@@ -32,5 +32,3 @@ The route is then formed from running the A star algorithm between the points an
 ### Placing Checkpoints
 
 To space the checkpoints evenly their locations are placed growing from the start and end of the race with minimum spacing intervals. This stops when the next placed checkpoint must be within the minimum spacing of the surrounding checkpoints
-
--- WIP --
